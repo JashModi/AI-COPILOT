@@ -1,0 +1,7 @@
+ticket_id,ticket_text,resolution
+1,User cannot connect to VPN error 809,Restart VPN and check firewall
+2,Outlook keeps asking password,Clear credential manager and re-login
+3,Computer extremely slow after update,Restart and check background apps
+4,Cannot access shared drive,Check permissions and reconnect drive
+5,Teams microphone not working,Check audio settings and drivers
+6,Printer not printing,Restart spooler service
